@@ -1,4 +1,7 @@
 .header {
-    background-color: black;
+    background-color: rgba(46, 44, 44, 0.041);
     border-bottom: 2px solid salmon;
+}
+.a{
+    color: red;
 }

@@ -1,13 +1,14 @@
-import logo from './logo.svg';
-import './App.css';
+import Header from './components/Header';
+import Banner from './components/Banner';
+import { Footer } from './components/Footer';
 
 function App() {
   return (
-    
-    <div className="App">
-      <img src={logo} className="App-logo" alt="logo" />
-      <a className='a_styles'>Alisson Ferreira</a>
-    </div>
+    <>
+      <Header />
+      <Banner />
+      <Footer />
+    </>
   );
 }
 
