@@ -1,0 +1,11 @@
+.container {
+  width: 100%;
+  padding: 20px 25px;
+}
+
+.container h2 {
+  font-size: 1.6rem;
+  font-weight: 600;
+  margin-bottom: 20px;
+  color: #2b2b2b;
+}
