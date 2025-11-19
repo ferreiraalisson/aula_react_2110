@@ -1,7 +1,42 @@
 .header {
-    background-color: rgba(46, 44, 44, 0.041);
-    border-bottom: 2px solid salmon;
+  width: 100%;
+  overflow: hidden;
+  padding: 15px 20px;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  background: rgba(20, 20, 20, 0.6);
+  backdrop-filter: blur(6px);
+  border-bottom: 1px solid #333;
+
+  position: sticky;
+  top: 0;
+  /* z-index: 1000; */
 }
-.a{
-    color: red;
+
+.logo {
+  font-size: 22px;
+  font-weight: 700;
+  color: #fff;
+  letter-spacing: 1px;
+}
+
+.nav {
+  display: flex;
+  gap: 30px;
+  padding-right: 40px; 
+}
+
+.link {
+  color: #bbb;
+  text-decoration: none;
+  font-size: 16px;
+  transition: 0.2s ease;
+}
+
+.link:hover {
+  color: #fff;
+  transform: translateY(-2px);
 }

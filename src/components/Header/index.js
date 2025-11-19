@@ -1,17 +1,17 @@
 import styles from './Header.module.css';
+import { Link } from "react-router-dom";
 
-function Header(){
-    return(
-        //conteudo de exibição
-        //JSX - HTML + xml (html com css dentro do js)
-        <header className={styles.header}>
-            <span> Aula Senac</span>
-            <nav >
-                <a href="#" className={styles.a}> Design</a>
-                <a href="#" className={styles.a}> React</a>
-            </nav>
-        </header>
-    )
+function Header() {
+  return (
+    <header className={styles.header}>
+      <span className={styles.logo}>HC Channel</span>
+
+      <nav className={styles.nav}>
+        <Link to="/" className={styles.link}>Home</Link>
+        <Link to="/watch" className={styles.link}>Assistir</Link>
+      </nav>
+    </header>
+  );
 }
 
 export default Header;

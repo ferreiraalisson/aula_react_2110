@@ -9,6 +9,7 @@ export default function Categoria({ title, videos }) {
 
       <div className={styles.carousel}>
         {videos.map((video) => (
+          
           <Card key={video.Id} data={video} />
         ))}
       </div>

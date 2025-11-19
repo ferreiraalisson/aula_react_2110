@@ -1,13 +1,25 @@
-.body{
-    background-color: rgb(107, 91, 91);
-    height: 100px;
-    position: fixed;
-    bottom: 0;
-    width: 100%;
-    color: white;
-    text-align: start;
-    padding: 15px 0;
-    display: flex;
-    flex-direction: column;
-    gap: 5px;
+.bodyFooter {
+  background: #0d0d0d;
+  border-top: 1px solid #222;
+  color: #ccc;
+
+  width: 100%;         /* corrigido (era 100vw) */
+  max-width: 100%;      /* corrigido */
+
+  height: 60px;         /* altura real */
+  padding: 0 40px;      /* tira padding vertical */
+  
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+
+  position: fixed;
+  bottom: 0;
+  left: 0;
+}
+
+.bodyFooter span {
+  cursor: pointer;
+  transition: 0.2s;
 }

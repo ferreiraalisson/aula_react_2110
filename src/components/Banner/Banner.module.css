@@ -1,28 +1,46 @@
-.LayoutBanner{
-    background-color: rgb(0, 0, 0);
-    height: 300px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
+/* Garantia de que nada cause scroll lateral */
+html, body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  overflow-x: hidden;
 }
 
-.logo {
-  height: 20vmin;
-  pointer-events: none;
+/* Banner principal */
+.banner {
+  width: 100%;
+  height: 300px;
+
+  background-image: url('./../../banner.jpg'); /* Ajuste a imagem */
+  background-size: cover; /* A imagem cobre toda a área */
+  background-position: center; /* Centraliza a imagem */
+  background-repeat: no-repeat;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  padding: 0 16px; /* Prevê pequenos textos sem estourar borda */
+  box-sizing: border-box;
 }
 
-/* @media (prefers-reduced-motion: no-preference) {
-  .logo {
-    animation: logo-spin infinite 20s linear;
-    
-  }
+/* Texto dentro do banner */
+.banner h1 {
+  font-size: 2.4rem;
+  color: white;
+  text-align: center;
+  font-weight: 700;
+  margin: 0;
+  text-shadow: 0 2px 8px rgba(0,0,0,0.5);
 }
 
-@keyframes logo-spin {
-  from {
-    transform: rotate(0deg);
+/* Responsividade: telas pequenas */
+@media (max-width: 600px) {
+  .banner {
+    height: 220px;
   }
-  to {
-    transform: rotate(90deg);
+
+  .banner h1 {
+    font-size: 1.7rem;
   }
-} */
+}
