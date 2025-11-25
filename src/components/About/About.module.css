@@ -1,7 +1,10 @@
 @import url('https://fonts.googleapis.com/css2?family=Metal+Mania&display=swap');
 
 .about {
-  padding: 40px 30px;
+  width: 100%;
+  padding-top: 40px;
+  padding-bottom: 40px;
+  padding-left: 30px;
   color: white;
   background: #0a0a0a;
   text-align: center;

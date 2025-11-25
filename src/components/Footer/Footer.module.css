@@ -7,16 +7,16 @@
   max-width: 100%;      /* corrigido */
 
   height: 60px;         /* altura real */
-  padding: 0 40px;      /* tira padding vertical */
+  padding: 0 18px;      /* tira padding vertical */
   
   display: flex;
   justify-content: center;
   align-items: center;
   gap: 20px;
 
-  position: fixed;
+  /* position: fixed;
   bottom: 0;
-  left: 0;
+  left: 0; */
 }
 
 .bodyFooter span {
