@@ -1,0 +1,25 @@
+@import url('https://fonts.googleapis.com/css2?family=Metal+Mania&display=swap');
+
+.about {
+  padding: 40px 30px;
+  color: white;
+  background: #0a0a0a;
+  text-align: center;
+}
+
+.about h2 {
+  font-family: "Metal Mania", cursive;
+  font-size: 4rem;
+  margin-bottom: 20px;
+  color: #f5cb5c; 
+}
+
+.about p {
+  font-size: 1.1rem;
+  line-height: 1.5;
+  color: #e6e6e6;
+  margin: 60px auto;
+  max-width: 700px;
+  padding: 0 20px;
+}
+

@@ -1,0 +1,17 @@
+.playlist-section {
+  padding: 0 20px;
+  margin-top: 40px;
+}
+
+.playlist-section h2 {
+  background-color: black;
+  font-size: 1.8rem;
+  margin-bottom: 20px;
+  color: #0a9396; /* teal hardcore moderno */
+}
+
+.playlists {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+  gap: 30px;
+}
