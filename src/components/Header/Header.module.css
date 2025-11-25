@@ -36,8 +36,9 @@
 .logoImage {
   /* Define a altura do logo para caber no header. 
      Como seu header tem padding 15px, algo entre 50px e 80px fica bom. */
-  height: 40px; 
+  height: 45px; 
   width: auto; /* Mantém a proporção correta */
+  padding-left: 40px;
   
   /* Opcional: Filtro para garantir que fique branco/brilhante 
      já que seu fundo é escuro, caso a imagem original esteja muito escura */
@@ -88,4 +89,31 @@
 
 .link:hover::after {
   width: 100%;
+}
+
+.searchContainer {
+    display: flex;
+    align-items: center;
+    margin: 0 20px;
+}
+
+.searchInput {
+    background: transparent;
+    width: 250px;
+    border: 1px solid #555;
+    border-radius: 8px;
+    padding: 8px 12px;
+    color: #fff;
+    font-family: inherit; /* Ou sua fonte Metal Mania se quiser ficar bem doido */
+    outline: none;
+    transition: 0.3s;
+}
+
+.searchInput:focus {
+    border-color: #f5cb5c; /* A cor amarela do seu logo */
+    box-shadow: 0 0 5px rgba(245, 203, 92, 0.5);
+}
+
+.searchInput::placeholder {
+    color: #888;
 }

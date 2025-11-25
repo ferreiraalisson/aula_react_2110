@@ -14,6 +14,7 @@ export default function PlaylistSection() {
         ].map((url, index) => (
           <iframe
             key={index}
+            title={`Playlist Spotify ${index + 1}`}
             src={`${url}?utm_source=generator`}
             width="100%"
             height="380"

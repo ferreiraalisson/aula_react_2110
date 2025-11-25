@@ -1,17 +1,32 @@
+import { useState, useEffect } from 'react';
+import { useSearchParams } from "react-router-dom";
 import Header from '../../components/Header';
 import Banner from '../../components/Banner';
 import Container from '../../components/Container';
 import { Footer } from '../../components/Footer';
 
-function watch() {
+
+
+function Watch() {
+  const [searchParams] = useSearchParams();
+  const [busca, setBusca] = useState('');
+
+  useEffect(() => {
+    const termoDaUrl = searchParams.get("q");
+    
+    if (termoDaUrl) {
+      setBusca(termoDaUrl);
+    }
+  }, [searchParams]);
+  
   return (
     <>
-      <Header />
+      <Header aoBuscar={setBusca} />
       <Banner />
-      <Container/>
+      <Container busca={busca}/>
       <Footer />
     </>
   );
 }
 
-export default watch;
+export default Watch;

@@ -1,4 +1,7 @@
+@import url('https://fonts.googleapis.com/css2?family=Metal+Mania&display=swap');
+
 .bodyFooter {
+  font-family: "Metal Mania", cursive;
   background: #0d0d0d;
   border-top: 1px solid #222;
   color: #ccc;
